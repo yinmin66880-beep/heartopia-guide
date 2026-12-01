@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-01",
   "weekday": "星期二",
-  "generatedAt": "2026-12-01 07:39:02",
+  "generatedAt": "2026-12-01 08:21:55",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -51,6 +51,10 @@ window.HEARTOPIA_DAILY = {
     {
       "name": "TapTap 策略库 · 天气预报汇总",
       "url": "https://www.taptap.cn/app/45213/strategy/entity-collection/283527"
+    },
+    {
+      "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
+      "url": "https://www.taptap.cn/user/741611957"
     }
   ],
   "audit": {
@@ -91,12 +95,12 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 3
+        "posts": 2
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 17
+        "posts": 14
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -110,8 +114,8 @@ window.HEARTOPIA_DAILY = {
       },
       {
         "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
-        "isTargetDate": false,
-        "posts": 7
+        "isTargetDate": true,
+        "posts": 8
       }
     ],
     "sourcesFailed": [],
