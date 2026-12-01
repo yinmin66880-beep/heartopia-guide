@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-01",
   "weekday": "星期二",
-  "generatedAt": "2026-12-01 08:21:55",
+  "generatedAt": "2026-12-01 11:46:15",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -95,7 +95,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 2
+        "posts": 4
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
