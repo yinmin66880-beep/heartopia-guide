@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-03",
   "weekday": "星期四",
-  "generatedAt": "2026-12-03 10:33:57",
+  "generatedAt": "2026-12-03 11:02:59",
   "status": "live",
   "weather": {
     "icon": "🌧️🌈",
@@ -80,12 +80,12 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 3
+        "posts": 2
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": false,
-        "posts": 12
+        "posts": 13
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -106,7 +106,6 @@ window.HEARTOPIA_DAILY = {
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
-      "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 学习到 2026-12-03 天气: 雨转彩虹",
       "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 新建物资条目 溜溜橡木: 11 号家园门口",
       "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 新建物资条目 无瑕萤石: 2 号家园门口"
     ]
