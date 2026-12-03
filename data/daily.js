@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-03",
   "weekday": "星期四",
-  "generatedAt": "2026-12-03 20:30:27",
+  "generatedAt": "2026-12-03 20:51:07",
   "status": "live",
   "weather": {
     "icon": "🌧️🌈",
@@ -110,7 +110,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 12
+        "posts": 15
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
