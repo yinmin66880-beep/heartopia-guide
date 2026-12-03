@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-03",
   "weekday": "星期四",
-  "generatedAt": "2026-12-03 20:51:07",
+  "generatedAt": "2026-12-03 21:51:11",
   "status": "live",
   "weather": {
     "icon": "🌧️🌈",
@@ -14,7 +14,8 @@ window.HEARTOPIA_DAILY = {
   "codes": [
     {
       "code": "FUM3VJN",
-      "note": "置顶码评 · 当日 23:59:59 前有效"
+      "note": "已获 2 个独立源交叉验证 · 当日有效",
+      "verified": 2
     }
   ],
   "redeemPath": "游戏内【手表】→【设置】→【兑换码】",
@@ -105,7 +106,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 0
+        "posts": 3
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",

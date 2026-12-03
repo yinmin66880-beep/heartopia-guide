@@ -5,7 +5,8 @@ window.HEARTOPIA_CODE_HISTORY = [
     "codes": [
       "FUM3VJN"
     ],
-    "api": true
+    "api": true,
+    "verified": 2
   },
   {
     "date": "2026-12-02",
