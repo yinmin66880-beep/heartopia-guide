@@ -9,12 +9,6 @@ window.HEARTOPIA_WEATHER = {
   },
   note: "Weather in Heartopia follows an official fixed schedule. Special weather (rain / rainbow / snow / meteor showers) determines limited fish and exclusive gathering spots.",
   days: {
-  "2026-11-07": {
-    "label": "Rain",
-    "icon": "🌧️",
-    "note": "06:00-12:00 Rain",
-    "fish": "Sand Bream · European Eel"
-  },
   "2026-11-12": {
     "label": "Rain → Rainbow",
     "icon": "🌧️🌈",
