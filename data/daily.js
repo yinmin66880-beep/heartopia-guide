@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-08",
   "weekday": "星期二",
-  "generatedAt": "2026-12-08 08:47:16",
+  "generatedAt": "2026-12-08 10:55:12",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -29,12 +29,20 @@ window.HEARTOPIA_DAILY = {
       "url": "https://www.taptap.cn/moment/651125368966612788"
     },
     {
+      "name": "TapTap 官方论坛 · 每日兑换码",
+      "url": "https://www.taptap.cn/moment/844636406570549558"
+    },
+    {
       "name": "TapTap 社区攻略 · 当日情报",
       "url": "https://www.taptap.cn/moment/844484238282589354"
     },
     {
       "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
       "url": "https://www.taptap.cn/app/45213/topic"
+    },
+    {
+      "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
+      "url": "https://www.taptap.cn/hashtag/心动小镇鑫时代"
     },
     {
       "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -76,7 +84,7 @@ window.HEARTOPIA_DAILY = {
       },
       {
         "name": "TapTap 官方论坛 · 每日兑换码",
-        "isTargetDate": false,
+        "isTargetDate": true,
         "posts": 1
       },
       {
@@ -87,12 +95,12 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 1
+        "posts": 2
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
-        "isTargetDate": false,
-        "posts": 15
+        "isTargetDate": true,
+        "posts": 12
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
