@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-11",
   "weekday": "星期五",
-  "generatedAt": "2026-12-11 12:45:18",
+  "generatedAt": "2026-12-11 14:32:14",
   "status": "live",
   "weather": null,
   "specialForecast": null,
