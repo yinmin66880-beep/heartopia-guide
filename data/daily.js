@@ -2,11 +2,16 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-11",
   "weekday": "星期五",
-  "generatedAt": "2026-12-11 15:43:56",
+  "generatedAt": "2026-12-11 19:32:04",
   "status": "live",
   "weather": null,
   "specialForecast": null,
-  "codes": [],
+  "codes": [
+    {
+      "code": "XSW9G6C",
+      "note": "置顶码评 · 当日 23:59:59 前有效"
+    }
+  ],
   "redeemPath": "游戏内【手表】→【设置】→【兑换码】",
   "codeRule": "每日兑换码约 18:00 更新，有效至当日 23:59:59",
   "resources": [
@@ -25,7 +30,7 @@ window.HEARTOPIA_DAILY = {
   "resourceUnlock": "需完成【寻找星灵】主线任务后才能采集",
   "sources": [
     {
-      "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
+      "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
       "url": "https://www.taptap.cn/moment/651125368966612788"
     },
     {
@@ -74,8 +79,8 @@ window.HEARTOPIA_DAILY = {
     "sourcesOk": [
       {
         "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
-        "isTargetDate": false,
-        "posts": 12
+        "isTargetDate": true,
+        "posts": 11
       },
       {
         "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
@@ -100,7 +105,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 12
+        "posts": 13
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -121,6 +126,7 @@ window.HEARTOPIA_DAILY = {
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
+      "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源） 提取到当日兑换码 XSW9G6C（努力再努力 18:00 发布）",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 10 号家园门口",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 11 号家园门口",
       "天气日历未覆盖 2026-12-11，等待自动学习或人工补录"
