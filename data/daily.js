@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-14",
   "weekday": "星期一",
-  "generatedAt": "2026-12-14 13:49:18",
+  "generatedAt": "2026-12-14 17:58:05",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -95,12 +95,12 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 1
+        "posts": 0
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 12
+        "posts": 15
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -121,8 +121,8 @@ window.HEARTOPIA_DAILY = {
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
-      "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 新建物资条目 溜溜橡木: 4 号家园门口",
-      "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 新建物资条目 无瑕萤石: 8 号家园门口",
+      "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API） 新建物资条目 溜溜橡木: 4 号家园门口",
+      "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API） 新建物资条目 无瑕萤石: 8 号家园门口",
       "天气日历未覆盖 2026-12-14，等待自动学习或人工补录"
     ]
   }
