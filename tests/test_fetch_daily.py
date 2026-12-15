@@ -309,6 +309,22 @@ class ForecastTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertIsNone(pipeline.parse_today_weather(text))
 
+    def test_dated_snow_through_midnight_preserves_unknown_hours(self):
+        card = '''<a class="moment-article__link" href="/moment/1">
+            <div>12.15心动小镇刚更新溜溜橡木和萤石位置</div>
+            <p>2026.12.15位置日报 早上6点到凌晨12点一直下雪<br>#心动小镇</p></a>'''
+        day = date(2026, 12, 15)
+        segments = pipeline.source_posts(card, day, "topic")
+        cal = {"days": {}}
+        pipeline.learn_weather(cal, segments, {"name": "topic"}, day, {"notes": []})
+        self.assertEqual(cal["days"], {
+            str(day): {"phases": [{"t": "snow", "s": 6, "e": 24}], "auto": True}})
+        for text in ("明天早上6点到凌晨12点一直下雪", "早上6点到凌晨1点一直下雪",
+                     "早上6点到凌晨12点一直下雪吗", "6到12一直下雪",
+                     "早上6点到凌晨12点可以买雪人", "早上6点到凌晨12点一直下雪的概率"):
+            with self.subTest(text=text):
+                self.assertIsNone(pipeline.parse_today_weather(text))
+
     def test_live_tomorrow_rain_is_not_today_weather(self):
         text = ("11.6号心动小镇攻略来啦！！！ 1、萤石和溜溜木在8号家园 "
                 "2、森林岛空心树可采摘 3、18点更新兑换码 "

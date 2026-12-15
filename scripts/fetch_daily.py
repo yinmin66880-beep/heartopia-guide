@@ -416,6 +416,8 @@ def weather_clock_hour(token, is_end=False):
     period, hour = match.group(1), int(match.group(2))
     if not period:
         return hour
+    if is_end and period == "凌晨" and hour == 12:
+        return 24
     if period in ("半夜", "午夜") and hour == 12:
         return 24 if is_end else 0
     if period == "晚上" and hour == 12:
@@ -433,6 +435,11 @@ def weather_clock_hour(token, is_end=False):
 
 def parse_weather_segment(seg):
     """帖子段内的「今日天气」→ phases；主帖无该关键词时识别「流星 18:00-24:00」格式。"""
+    # 将明确的持续降水描述转成已有的时段格式，保留原有钟点校验。
+    seg = re.sub(
+        rf"(?<![\d:])({WEATHER_CLOCK})(?<=点)\s*到\s*({WEATHER_CLOCK})(?<=点)"
+        r"\s*一直(下雪|下雨)(?=\s*(?:$|[，,。；;！!#]))",
+        r"\1-\2\3", seg)
     m = re.search(
         r"(?:今日天气|小镇天气)\s*[:：]?\s*(.+?)"
         r"(?=\s*\d{1,2}日\s*周|\s*🎁|每日物资|活动时间表|⏰|溜溜|萤石|$)", seg)
