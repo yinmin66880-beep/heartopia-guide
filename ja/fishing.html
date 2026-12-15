@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ハートピア釣り図鑑・釣りプランナー | 攻略手帳</title>
-<meta name="description" content="観測した天気とサーバー時刻で釣りの予定を作成。コミュニティの部分的な魚データを検索し、収集・解放済みリストを端末内に保存できます。">
+<title>ハートピア 魚図鑑｜釣り場・時間帯・天気で探す | ハートピア攻略手帳</title>
+<meta name="description" content="ハートピアの魚24種を一覧で比較。魚名や釣り場、時間帯、天気で絞り込めます。釣りプランナーでは今の条件に合う魚を探し、釣った魚を記録できます。">
 <meta name="keywords" content="ハートピア釣り,ハートピア魚,ハートピア釣り攻略,ハートピアニシキゴイ,ハートピアシュモクザメ,ハートピア伝説の魚">
 <link rel="canonical" href="https://heartopiaguide.net/ja/fishing">
 <link rel="alternate" hreflang="zh-CN" href="https://heartopiaguide.net/fishing">
@@ -13,8 +13,8 @@
 <link rel="alternate" hreflang="ko" href="https://heartopiaguide.net/ko/fishing">
 <link rel="alternate" hreflang="x-default" href="https://heartopiaguide.net/fishing">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ハートピア釣り図鑑・釣りプランナー | 攻略手帳">
-<meta property="og:description" content="観測した天気とサーバー時刻で釣りの予定を作成。コミュニティの部分的な魚データを検索し、収集・解放済みリストを端末内に保存できます。">
+<meta property="og:title" content="ハートピア 魚図鑑｜釣り場・時間帯・天気で探す | ハートピア攻略手帳">
+<meta property="og:description" content="ハートピアの魚24種を一覧で比較。魚名や釣り場、時間帯、天気で絞り込めます。釣りプランナーでは今の条件に合う魚を探し、釣った魚を記録できます。">
 <meta property="og:url" content="https://heartopiaguide.net/ja/fishing">
 <meta name="theme-color" content="#FAF5EA">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
@@ -27,6 +27,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/ja-catalog.css">
 </head>
 <body data-page="fishing">
 
@@ -47,16 +48,34 @@
   </div>
 </nav>
 
-<header class="page-hero"><p class="crumbs"><a href="./">Heartopia Guide</a> / ハートピア釣りプランナー</p><span class="hero-kicker display">🎣 部分的な登録データを見る</span><h1 class="display">ハートピア釣りプランナー</h1><p class="page-sub">選択した条件に合う登録データを探し、個人の収集リストを管理できます。魚名、場所、正確な条件はゲーム内図鑑を確認してください。</p></header>
+<header class="page-hero">
+  <p class="crumbs"><a href="./">ホーム</a> / 魚図鑑</p>
+  <span class="hero-kicker display">🎣 釣り場・時間帯・天気</span>
+  <h1 class="display">ハートピア <em>魚図鑑</em></h1>
+  <p class="page-sub">魚や釣り場の名前で24種を検索。今の天気に合う魚は、釣りプランナーで探せます。</p>
+  <div class="catalog-jumps"><a href="#fish-list">魚の一覧</a><a href="#now">今釣れる魚を探す</a><a href="weather">今日の天気</a></div>
+</header>
 
-<main class="wrap"><section id="now" style="padding-top:28px"><h2 class="display">今、何が釣れる？</h2><div class="panel" id="catchPlanner">
+<main class="wrap">
+  <section data-catalog id="fish-list">
+    <h2 class="display">魚の一覧と釣れる条件</h2>
+    <p class="sec-desc">コミュニティの記録に基づく一覧です。地名や条件はゲーム内の図鑑でもご確認ください。</p>
+    <div class="catalog-tools" hidden>
+      <label for="catalog-search">魚名・釣り場・時間帯・天気</label>
+      <input id="catalog-search" type="search" placeholder="例：静かな川 雨" autocomplete="off">
+      <button type="button">クリア</button>
+      <span role="status"></span>
+    </div>
+    <div class="tbl-scroll"><table class="planner-static-table"><thead><tr><th scope="col">魚名</th><th scope="col">釣り場</th><th scope="col">時間帯</th><th scope="col">天気</th></tr></thead><tbody><tr><td>ミノー</td><td>静かな川</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>ブルーギル</td><td>静かな川</td><td>朝 / 昼</td><td>晴れ</td></tr><tr><td>サンドブリーム</td><td>静かな川</td><td>終日</td><td>雨</td></tr><tr><td>パーチ</td><td>川</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>ニジマス</td><td>湖</td><td>朝 / 昼</td><td>虹</td></tr><tr><td>サクラエビ</td><td>温泉の小川</td><td>朝</td><td>晴れ</td></tr><tr><td>海エビ</td><td>東の海</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>カツオ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>サケ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>アジ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>イワシ</td><td>旧海 · クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>フグ</td><td>旧海</td><td>昼 / 夜</td><td>晴れ</td></tr><tr><td>ヒラメ</td><td>旧海</td><td>夜 / 深夜</td><td>晴れ / 雨</td></tr><tr><td>ウナギ</td><td>旧海</td><td>夜</td><td>雨 / 虹</td></tr><tr><td>クロダイ</td><td>旧海</td><td>夜</td><td>晴れ</td></tr><tr><td>シュモクザメ</td><td>クジラ海</td><td>朝 / 昼</td><td>虹</td></tr><tr><td>サバ</td><td>クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>アトランティックサーモン</td><td>クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>ギンザメ</td><td>全海域</td><td>深夜</td><td>晴れ</td></tr><tr><td>ギンコショウドジョウ</td><td>旧海</td><td>終日</td><td>晴れ</td></tr><tr><td>オマールエビ</td><td>東の海</td><td>夜</td><td>晴れ / 雨</td></tr><tr><td>ズワイガニ</td><td>氷雪海域</td><td>夜</td><td>雪</td></tr><tr><td>氷の海の天使</td><td>氷雪海域</td><td>終日</td><td>雪</td></tr><tr><td>ニシキゴイ</td><td>秘密の池</td><td>深夜</td><td>晴れ</td></tr></tbody></table></div>
+  </section>
+<section id="now" style="padding-top:28px"><h2 class="display">今、何が釣れる？</h2><div class="panel" id="catchPlanner">
 <div class="planner-toolbar"><label>時計の基準<select id="plannerMode" aria-label="時計の基準"><option value="source">情報源カレンダー（UTC+8）</option><option value="custom">自分のサーバー時刻・観測天気</option></select></label><label id="plannerOffsetRow" hidden>サーバーのUTC時差<input id="plannerOffset" aria-label="サーバーのUTC時差" type="number" min="-12" max="14" step="0.25" value="8"></label><label>計画用の時間区分<select id="plannerPeriod" aria-label="計画用の時間区分"><option value="auto">選択した時計に合わせる</option><option value="morning">朝（06–12）</option><option value="afternoon">午後（12–18）</option><option value="evening">夜（18–24）</option><option value="night">深夜（00–06）</option></select></label><label>観測した天気<select id="plannerWeather" aria-label="観測した天気"><option value="">天気を選択</option><option value="sunny">晴れ</option><option value="rain">雨</option><option value="rainbow">虹</option><option value="snow">雪</option></select></label><label>自分の釣りレベル<input id="plannerLevel" aria-label="自分の釣りレベル" type="number" min="1" max="99" step="1" value="1"></label></div>
 <p class="planner-clock" id="plannerClock">UTC+8</p><p class="planner-scope" id="plannerCondition">予定を立てる前に情報の日付を確認してください。TapTapコミュニティの記録が基準で、すべてのゲーム地域との一致を独立検証したものではありません。</p><p class="planner-note" id="plannerScope">既存のコミュニティ攻略データ24件を使用しています。網羅性、翻訳した地名、正確な条件はゲーム内での再確認待ちです。完全な公式図鑑ではありません。</p><details class="planner-note"><summary>ⓘ データ範囲と解放レベル</summary><p>登録データの解放レベルは未確認です。レベルは設定として保存します。ゲーム内図鑑で解放済みの項目にチェックすると確実に絞り込めます。6時間区分は計画用で、魚ごとの確認済み出現時間ではありません。</p></details>
 <div class="planner-checks"><label><input type="checkbox" id="plannerBrowseAll">全登録のリストを管理（天気・時間で絞り込まない）</label><label><input type="checkbox" id="plannerMissing">未収集のみ</label><label><input type="checkbox" id="plannerUnlocked">自分の解放済みのみ</label></div>
 <label for="plannerSearch">魚名・場所を検索</label><input class="search-input" id="plannerSearch" type="search" autocomplete="off" placeholder="魚名・場所を検索">
 <div class="planner-summary"><strong id="plannerCount" role="status" aria-live="polite"></strong><button type="button" class="planner-action" id="plannerShare">予定リンクをコピー</button><button type="button" class="planner-action" id="plannerClear">チェックリストを消去</button></div><input class="search-input" id="plannerShareUrl" readonly hidden aria-label="Plan URL"><p class="planner-status" id="plannerStatus" role="status"></p><p class="planner-note">収集・解放リストとレベルはこのブラウザ内に保存します。登録不要です。保存した収集リストは消去ボタンで削除できます。</p>
 <div class="fish-grid" id="plannerResults"><p class="planner-empty">天気を選択. 既存のコミュニティ攻略データ24件を使用しています。網羅性、翻訳した地名、正確な条件はゲーム内での再確認待ちです。完全な公式図鑑ではありません。</p></div></div></section>
-<section><h2 class="display">記録の使い方</h2><p class="sec-desc">既存のコミュニティ攻略データ24件を使用しています。網羅性、翻訳した地名、正確な条件はゲーム内での再確認待ちです。完全な公式図鑑ではありません。</p><details><summary>部分的な登録データを見る (24)</summary><div class="tbl-scroll"><table class="planner-static-table"><thead><tr><th scope="col">魚名</th><th scope="col">コミュニティの地名表記</th><th scope="col">時間の表記</th><th scope="col">天気の表記</th></tr></thead><tbody><tr><td>ミノー</td><td>静かな川</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>ブルーギル</td><td>静かな川</td><td>朝 / 昼</td><td>晴れ</td></tr><tr><td>サンドブリーム</td><td>静かな川</td><td>終日</td><td>雨</td></tr><tr><td>パーチ</td><td>川</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>ニジマス</td><td>湖</td><td>朝 / 昼</td><td>虹</td></tr><tr><td>サクラエビ</td><td>温泉の小川</td><td>朝</td><td>晴れ</td></tr><tr><td>海エビ</td><td>東の海</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>カツオ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>サケ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>アジ</td><td>全海域</td><td>終日</td><td>晴れ / 雨 / 虹</td></tr><tr><td>イワシ</td><td>旧海 · クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>フグ</td><td>旧海</td><td>昼 / 夜</td><td>晴れ</td></tr><tr><td>ヒラメ</td><td>旧海</td><td>夜 / 深夜</td><td>晴れ / 雨</td></tr><tr><td>ウナギ</td><td>旧海</td><td>夜</td><td>雨 / 虹</td></tr><tr><td>クロダイ</td><td>旧海</td><td>夜</td><td>晴れ</td></tr><tr><td>シュモクザメ</td><td>クジラ海</td><td>朝 / 昼</td><td>虹</td></tr><tr><td>サバ</td><td>クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>アトランティックサーモン</td><td>クジラ海</td><td>終日</td><td>晴れ / 雨</td></tr><tr><td>ギンザメ</td><td>全海域</td><td>深夜</td><td>晴れ</td></tr><tr><td>ギンコショウドジョウ</td><td>旧海</td><td>終日</td><td>晴れ</td></tr><tr><td>オマールエビ</td><td>東の海</td><td>夜</td><td>晴れ / 雨</td></tr><tr><td>ズワイガニ</td><td>氷雪海域</td><td>夜</td><td>雪</td></tr><tr><td>氷の海の天使</td><td>氷雪海域</td><td>終日</td><td>雪</td></tr><tr><td>ニシキゴイ</td><td>秘密の池</td><td>深夜</td><td>晴れ</td></tr></tbody></table></div></details></section>
+
 <section><h2 class="display">目的別ガイド</h2><div class="planner-guides" id="focusedGuideLinks"><a href="rain-fishing-guide">ハートピア 雨の日の釣りガイド：出発前の準備と釣れない時の確認</a><a href="rainbow-planning-guide">ハートピア 虹の天気ガイド：短い時間で迷わない行動計画</a><a href="fish-collection-guide">ハートピア 魚図鑑の埋め方：未収集の整理と出現条件の確認</a><a href="weather-time-guide">ハートピア 天気カレンダーの読み方：サーバー時刻・日付・未確認情報</a><a href="small-house-planning-guide">ハートピア 小さな家の作り方：間取りから考える建築計画</a></div><a class="planner-action" href="weather">📅 ハートピアの今日の天気 →</a></section></main>
 
 <footer>
@@ -90,5 +109,6 @@
 <script src="../assets/js/analytics.js"></script>
 <script src="../assets/js/planner-core.js"></script>
 <script src="../assets/js/fishing-planner.js"></script>
+<script src="../assets/js/ja-catalog.js"></script>
 </body>
 </html>
