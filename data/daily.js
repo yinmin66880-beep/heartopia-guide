@@ -2,9 +2,14 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-15",
   "weekday": "星期二",
-  "generatedAt": "2026-12-15 08:03:55",
+  "generatedAt": "2026-12-15 08:11:13",
   "status": "live",
-  "weather": null,
+  "weather": {
+    "icon": "❄️",
+    "label": "雪",
+    "detail": "06:00-24:00 雪",
+    "fishTip": "❄️ 雪天限定：雪蟹、冰海天使（冰雪海域）。"
+  },
   "specialForecast": null,
   "codes": [],
   "redeemPath": "游戏内【手表】→【设置】→【兑换码】",
@@ -84,7 +89,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": false,
-        "posts": 15
+        "posts": 16
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -107,7 +112,7 @@ window.HEARTOPIA_DAILY = {
     "notes": [
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 7 号家园门口",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 2 号家园门口",
-      "天气日历未覆盖 2026-12-15，等待自动学习或人工补录"
+      "话题广场 · 心动小镇每日攻略（筱鑫全文字帖） 学习到 2026-12-15 天气: 雪"
     ]
   }
 };
