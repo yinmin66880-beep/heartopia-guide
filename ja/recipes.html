@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ハートピア料理レシピ大全：全レシピ×利益ルート（料理Lv.1-12）| ハートピア攻略</title>
-<meta name="description" content="ハートピア（Heartopia）料理レシピ大全：解放条件（発展家協会5級＋趣味拡張券）、Lv.1-12の全レシピ表（シーフードピザ 780／アップルパイ 730／チーズケーキ 480…）、ジャム8種、利益ルート（キャンプセット 1600+／蒸しタラバガニ 3000+）、体力回復値まで。コミュニティデータ照合済み。">
+<title>ハートピア レシピ一覧｜料理の材料・解放条件・売値 | ハートピア攻略手帳</title>
+<meta name="description" content="ハートピアの料理を名前や材料から検索。解放レベルと星1の売値を一覧で比較できます。ジャム8種の材料、金策向けの料理、イベント限定レシピも紹介します。">
 <meta name="keywords" content="ハートピアレシピ,ハートピア料理,ハートピアレシピ一覧,ハートピア料理解放,ハートピア稼げる料理,ハートピアジャム,Heartopia recipes">
 <link rel="canonical" href="https://heartopiaguide.net/ja/recipes">
 <link rel="alternate" hreflang="zh-CN" href="https://heartopiaguide.net/recipes">
@@ -13,8 +13,8 @@
 <link rel="alternate" hreflang="ko" href="https://heartopiaguide.net/ko/recipes">
 <link rel="alternate" hreflang="x-default" href="https://heartopiaguide.net/recipes">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ハートピア料理レシピ大全：全配方×利益ルート | ハートピア攻略">
-<meta property="og:description" content="解放条件 · Lv.1-12レシピ早見表 · ジャム8種 · 利益ルート — 料理はこの1ページで。">
+<meta property="og:title" content="ハートピア レシピ一覧｜料理の材料・解放条件・売値 | ハートピア攻略手帳">
+<meta property="og:description" content="ハートピアの料理を名前や材料から検索。解放レベルと星1の売値を一覧で比較できます。ジャム8種の材料、金策向けの料理、イベント限定レシピも紹介します。">
 <meta property="og:url" content="https://heartopiaguide.net/ja/recipes">
 <meta name="theme-color" content="#FAF5EA">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
@@ -65,6 +65,7 @@
 </script>
 <!-- adsense:auto-ads -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3254582406359037" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/css/ja-catalog.css">
 </head>
 <body data-page="recipes">
 
@@ -87,12 +88,57 @@
 
 <header class="page-hero">
   <p class="crumbs"><a href="./">ホーム</a> / 料理レシピ</p>
-  <span class="hero-kicker display" style="background:var(--gold);color:#fff">🍳 Lv.1-12 · 検証済みレシピ</span>
-  <h1 class="display">料理<em>レシピ大全</em></h1>
-  <p class="page-sub">料理解放から利益爆発まで — <b>全レシピ早見表、ジャム8種、利益ルート、体力数値</b>。レシピと売値は 17173 / 遊侠 / TapTap コミュニティ攻略の照合データ。1つ星基準値はゲーム内で確認できます。</p>
+  <span class="hero-kicker display">🍳 料理・ジャム・金策</span>
+  <h1 class="display">ハートピア <em>レシピ一覧</em></h1>
+  <p class="page-sub">料理名で材料を確認したり、手持ちの食材を使うレシピを探したりできます。</p>
+  <div class="catalog-jumps"><a href="#recipe-table-sec">料理一覧</a><a href="#jam">ジャム8種</a><a href="#profit">金策向け料理</a><a href="#event-recipes">イベント料理</a></div>
 </header>
 
 <main class="wrap">
+  <section data-catalog id="recipe-table-sec">
+    <div class="sec-head">
+      <h2 class="display"><span class="wavy">料理の材料・解放条件・売値</span></h2>
+    </div>
+    <p class="sec-desc">売値はコミュニティ整理の<b>1つ星基準値</b>。「利益」は 9game 実測基準で、食材相場により変動。</p>
+    <div class="catalog-tools" hidden>
+      <label for="catalog-search">料理名・材料・解放条件</label>
+      <input id="catalog-search" type="search" placeholder="例：牛乳 小麦" autocomplete="off">
+      <button type="button">クリア</button>
+      <span role="status"></span>
+    </div>
+    <div class="tbl-scroll">
+      <table class="recipe-table">
+        <thead>
+          <tr><th scope="col">料理</th><th scope="col">材料</th><th scope="col">解放</th><th scope="col">1★売値</th><th scope="col">メモ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="dish">🥗 ガーデンサラダ</td><td>任意の野菜 ×2</td><td class="lv">自動解放</td><td class="price">90</td><td class="memo">体力 +35</td></tr>
+          <tr><td class="dish">🥣 ミックスジャム</td><td>任意のフルーツ/トマト ×4</td><td class="lv">自動解放</td><td class="price">160</td><td class="memo">体力 +22 · 序盤の第一歩</td></tr>
+          <tr><td class="dish">🍟 フィッシュ＆チップス</td><td>任意の魚 ×2 + ジャガイモ ×2</td><td class="lv">Lv.1</td><td class="price">310</td><td class="memo">体力 +45+</td></tr>
+          <tr><td class="dish">🍰 チーズケーキ</td><td>チーズ + 牛乳 + 小麦</td><td class="lv">Lv.1</td><td class="price">480</td><td class="memo">Lv.1の利益天井</td></tr>
+          <tr><td class="dish">☕ コーヒー</td><td>コーヒー豆 ×4</td><td class="lv">Lv.2</td><td class="price">290</td><td class="memo">体力 +40</td></tr>
+          <tr><td class="dish">🥛 カフェラテ</td><td>コーヒー豆 ×2 + 牛乳 ×2</td><td class="lv">Lv.2</td><td class="price">300</td><td class="memo">キャンプセットの材料</td></tr>
+          <tr><td class="dish">🍤 シーフードリゾット</td><td>任意の貝 ×2 + トマト + 小麦</td><td class="lv">Lv.3</td><td class="price">490</td><td class="memo">キャンドルディナーの材料</td></tr>
+          <tr><td class="dish">🍲 カントリーシチュー</td><td>トマト + ジャガイモ + レタス</td><td class="lv">Lv.3</td><td class="price">640</td><td class="memo">野菜のみ、畑直送</td></tr>
+          <tr><td class="dish">🍕 シーフードピザ</td><td>任意の魚 + トマトソース + 小麦 + チーズ</td><td class="lv">Lv.4</td><td class="price">780</td><td class="memo">1★利益約225 · 中盤の主力</td></tr>
+          <tr><td class="dish">🍝 ミートソースパスタ</td><td>肉 + トマト + 小麦 + チーズ</td><td class="lv">Lv.4</td><td class="price">670</td><td class="memo">—</td></tr>
+          <tr><td class="dish">🥧 アップルパイ</td><td>リンゴ + 小麦 + 卵 + クリーム</td><td class="lv">Lv.5</td><td class="price">730</td><td class="memo">1★利益約167</td></tr>
+          <tr><td class="dish">🌽 コーンスープ</td><td>牛乳 + バター + トウモロコシ ×2</td><td class="lv">Lv.5</td><td class="price">—</td><td class="memo">実測1杯450+の利益</td></tr>
+          <tr><td class="dish">🍮 ティラミス</td><td>コーヒー + 卵 + 牛乳 + チーズ</td><td class="lv">Lv.6</td><td class="price">—</td><td class="memo">利益300+ · 初夏の大好きな贈り物</td></tr>
+          <tr><td class="dish">🏕️ キャンプセット</td><td>コーヒー/ラテ + シーフードピザ + アップルパイ + フィッシュ＆チップス</td><td class="lv">Lv.7</td><td class="price">—</td><td class="memo">利益1600+ · 4品コンプリート</td></tr>
+          <tr><td class="dish">🦞 ロブスターの冷製</td><td>北欧ザリガニ ×3 + レタス</td><td class="lv">Lv.8</td><td class="price">—</td><td class="memo">利益1000+</td></tr>
+          <tr><td class="dish">🕯️ キャンドルディナー</td><td>ガーデンサラダ + 燻製フィッシュベーグル + シーフードリゾット + ティラミス</td><td class="lv">Lv.9</td><td class="price">—</td><td class="memo">高星で利益爆発</td></tr>
+          <tr><td class="dish">🦀 蒸しタラバガニ</td><td>タラバガニ ×3 + クリーム</td><td class="lv">Lv.10</td><td class="price">—</td><td class="memo">利益3000+ · 終盤の王</td></tr>
+          <tr><td class="dish">🍵 紅茶ドリンク</td><td>紅茶 ×2 + 牛乳 ×2</td><td class="lv">Lv.11</td><td class="price">—</td><td class="memo">アフタヌーンティーの材料</td></tr>
+          <tr><td class="dish">🥤 ミルクシェイク</td><td>任意のフルーツ ×2 + 牛乳 ×2</td><td class="lv">Lv.11</td><td class="price">—</td><td class="memo">フルーツ変種あり</td></tr>
+          <tr><td class="dish">☕ 極上アフタヌーンティー</td><td>紅茶ドリンク ×2 + チーズケーキ ×2</td><td class="lv">Lv.12</td><td class="price">—</td><td class="memo">卒業レシピ</td></tr>
+          <tr><td class="dish">🍄 キノコパイ</td><td>任意のキノコ ×2 + 小麦 + 卵</td><td class="lv">マッシモで購入</td><td class="price">—</td><td class="memo">トリュフ版は体力60+</td></tr>
+          <tr><td class="dish">☁️ クラウドロール</td><td>任意の砂糖 ×2 + 牛乳 + 卵</td><td class="lv">ドリス商店</td><td class="price">—</td><td class="memo">願いの星50個 · 雨/虹の日限定</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
 
   <section class="reveal" style="padding-top:40px">
     <div class="sec-head">
@@ -132,46 +178,7 @@
     </div>
   </section>
 
-  <section class="reveal" id="recipe-table-sec">
-    <div class="sec-head">
-      <span class="sec-tag display coral" style="background:var(--coral)">📋 早見表</span>
-      <h2 class="display"><span class="wavy">全レシピ表（解放レベル順）</span></h2>
-    </div>
-    <p class="sec-desc">売値はコミュニティ整理の<b>1つ星基準値</b>。「利益」は 9game 実測基準で、食材相場により変動。イベント限定レシピはページ末尾へ。</p>
-    <div class="tbl-scroll">
-      <table class="recipe-table">
-        <thead>
-          <tr><th>料理</th><th>材料</th><th>解放</th><th>1★売値</th><th>メモ</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="dish">🥗 ガーデンサラダ</td><td>任意の野菜 ×2</td><td class="lv">自動解放</td><td class="price">90</td><td class="memo">体力 +35</td></tr>
-          <tr><td class="dish">🥣 ミックスジャム</td><td>任意のフルーツ/トマト ×4</td><td class="lv">自動解放</td><td class="price">160</td><td class="memo">体力 +22 · 序盤の第一歩</td></tr>
-          <tr><td class="dish">🍟 フィッシュ＆チップス</td><td>任意の魚 ×2 + ジャガイモ ×2</td><td class="lv">Lv.1</td><td class="price">310</td><td class="memo">体力 +45+</td></tr>
-          <tr><td class="dish">🍰 チーズケーキ</td><td>チーズ + 牛乳 + 小麦</td><td class="lv">Lv.1</td><td class="price">480</td><td class="memo">Lv.1の利益天井</td></tr>
-          <tr><td class="dish">☕ コーヒー</td><td>コーヒー豆 ×4</td><td class="lv">Lv.2</td><td class="price">290</td><td class="memo">体力 +40</td></tr>
-          <tr><td class="dish">🥛 カフェラテ</td><td>コーヒー豆 ×2 + 牛乳 ×2</td><td class="lv">Lv.2</td><td class="price">300</td><td class="memo">キャンプセットの材料</td></tr>
-          <tr><td class="dish">🍤 シーフードリゾット</td><td>任意の貝 ×2 + トマト + 小麦</td><td class="lv">Lv.3</td><td class="price">490</td><td class="memo">キャンドルディナーの材料</td></tr>
-          <tr><td class="dish">🍲 カントリーシチュー</td><td>トマト + ジャガイモ + レタス</td><td class="lv">Lv.3</td><td class="price">640</td><td class="memo">野菜のみ、畑直送</td></tr>
-          <tr><td class="dish">🍕 シーフードピザ</td><td>任意の魚 + トマトソース + 小麦 + チーズ</td><td class="lv">Lv.4</td><td class="price">780</td><td class="memo">1★利益約225 · 中盤の主力</td></tr>
-          <tr><td class="dish">🍝 ミートソースパスタ</td><td>肉 + トマト + 小麦 + チーズ</td><td class="lv">Lv.4</td><td class="price">670</td><td class="memo">—</td></tr>
-          <tr><td class="dish">🥧 アップルパイ</td><td>リンゴ + 小麦 + 卵 + クリーム</td><td class="lv">Lv.5</td><td class="price">730</td><td class="memo">1★利益約167</td></tr>
-          <tr><td class="dish">🌽 コーンスープ</td><td>牛乳 + バター + トウモロコシ ×2</td><td class="lv">Lv.5</td><td class="price">—</td><td class="memo">実測1杯450+の利益</td></tr>
-          <tr><td class="dish">🍮 ティラミス</td><td>コーヒー + 卵 + 牛乳 + チーズ</td><td class="lv">Lv.6</td><td class="price">—</td><td class="memo">利益300+ · 初夏の大好きな贈り物</td></tr>
-          <tr><td class="dish">🏕️ キャンプセット</td><td>コーヒー/ラテ + シーフードピザ + アップルパイ + フィッシュ＆チップス</td><td class="lv">Lv.7</td><td class="price">—</td><td class="memo">利益1600+ · 4品コンプリート</td></tr>
-          <tr><td class="dish">🦞 ロブスターの冷製</td><td>北欧ザリガニ ×3 + レタス</td><td class="lv">Lv.8</td><td class="price">—</td><td class="memo">利益1000+</td></tr>
-          <tr><td class="dish">🕯️ キャンドルディナー</td><td>ガーデンサラダ + 燻製フィッシュベーグル + シーフードリゾット + ティラミス</td><td class="lv">Lv.9</td><td class="price">—</td><td class="memo">高星で利益爆発</td></tr>
-          <tr><td class="dish">🦀 蒸しタラバガニ</td><td>タラバガニ ×3 + クリーム</td><td class="lv">Lv.10</td><td class="price">—</td><td class="memo">利益3000+ · 終盤の王</td></tr>
-          <tr><td class="dish">🍵 紅茶ドリンク</td><td>紅茶 ×2 + 牛乳 ×2</td><td class="lv">Lv.11</td><td class="price">—</td><td class="memo">アフタヌーンティーの材料</td></tr>
-          <tr><td class="dish">🥤 ミルクシェイク</td><td>任意のフルーツ ×2 + 牛乳 ×2</td><td class="lv">Lv.11</td><td class="price">—</td><td class="memo">フルーツ変種あり</td></tr>
-          <tr><td class="dish">☕ 極上アフタヌーンティー</td><td>紅茶ドリンク ×2 + チーズケーキ ×2</td><td class="lv">Lv.12</td><td class="price">—</td><td class="memo">卒業レシピ</td></tr>
-          <tr><td class="dish">🍄 キノコパイ</td><td>任意のキノコ ×2 + 小麦 + 卵</td><td class="lv">マッシモで購入</td><td class="price">—</td><td class="memo">トリュフ版は体力60+</td></tr>
-          <tr><td class="dish">☁️ クラウドロール</td><td>任意の砂糖 ×2 + 牛乳 + 卵</td><td class="lv">ドリス商店</td><td class="price">—</td><td class="memo">願いの星50個 · 雨/虹の日限定</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="reveal">
+  <section class="reveal" id="jam">
     <div class="sec-head">
       <span class="sec-tag display blue">🍓 序盤のエンジン</span>
       <h2 class="display"><span class="wavy">ジャム8種コンプリート</span></h2>
@@ -190,7 +197,7 @@
     <div class="warn-box" style="margin-top:18px;background:rgba(232,184,75,.1);border-color:rgba(232,184,75,.45)">💡 <b>畑で採れたものをそのまま煮る</b> — リンゴ（270）とパイナップル（280）がジャム価格の天井。果樹はリンゴ、空き地はパイナップルで補充すれば生産線が止まりません。</div>
   </section>
 
-  <section class="reveal">
+  <section class="reveal" id="profit">
     <div class="sec-head">
       <span class="sec-tag display green">📈 ルート</span>
       <h2 class="display"><span class="wavy">利益ルート：段階別の最適解</span></h2>
@@ -244,7 +251,7 @@
     <div class="warn-box" style="margin-top:18px">🧮 <b>数値の読み方</b> — 「利益」はコミュニティ実測（★1 材料）基準。星上げは料理の売値も材料の機会費用も同時に上げるため、★2 以上は鍋にかける前に比価を。タラバガニの利益は <a href="weather">天気ウィンドウ</a> での採集待ちに依存します — 満稼働で日収を試算しないこと。</div>
   </section>
 
-  <section class="reveal">
+  <section class="reveal" id="event-recipes">
     <div class="sec-head">
       <span class="sec-tag display" style="background:var(--coral)">限定</span>
       <h2 class="display"><span class="wavy">イベント限定料理</span></h2>
@@ -318,5 +325,6 @@
 <script src="../assets/js/lang.js"></script>
 <script src="../assets/js/analytics-config.js"></script>
 <script src="../assets/js/analytics.js"></script>
+<script src="../assets/js/ja-catalog.js"></script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ハートピアプレゼント攻略：住民好感度早見表（好きな贈り物×誕生日×ハート5イベント）| ハートピア攻略</title>
-<meta name="description" content="ハートピア（Heartopia）住民プレゼント攻略：主要NPC全員の好きな贈り物早見表（初夏はイチゴムース、百里零は鉱石、嵐はリンゴ…）、プレゼントの仕組み（全住民で1日10回共有）、好感度 tier の数値、誕生日カレンダー、ハート5の招待イベントまで。公式攻略Wiki と照合済みデータ。">
+<title>ハートピア 住民の好きなもの一覧｜誕生日とプレゼント | ハートピア攻略手帳</title>
+<meta name="description" content="ハートピアの住民ごとに、誕生日、大好きなプレゼント、苦手なものを一覧で確認。住民名やアイテム名で検索でき、季節別の誕生日カレンダーも見られます。">
 <meta name="keywords" content="ハートピアプレゼント,ハートピア好感度,ハートピア住民,ハートピア贈り物,ハートピア誕生日,Heartopia gift">
 <link rel="canonical" href="https://heartopiaguide.net/ja/gifts">
 <link rel="alternate" hreflang="zh-CN" href="https://heartopiaguide.net/gifts">
@@ -13,8 +13,8 @@
 <link rel="alternate" hreflang="ko" href="https://heartopiaguide.net/ko/gifts">
 <link rel="alternate" hreflang="x-default" href="https://heartopiaguide.net/gifts">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ハートピアプレゼント攻略：住民好感度早見表 | ハートピア攻略">
-<meta property="og:description" content="好きな贈り物早見表 · 毎日のプレゼント仕組み · 誕生日カレンダー · ハート5イベント。">
+<meta property="og:title" content="ハートピア 住民の好きなもの一覧｜誕生日とプレゼント | ハートピア攻略手帳">
+<meta property="og:description" content="ハートピアの住民ごとに、誕生日、大好きなプレゼント、苦手なものを一覧で確認。住民名やアイテム名で検索でき、季節別の誕生日カレンダーも見られます。">
 <meta property="og:url" content="https://heartopiaguide.net/ja/gifts">
 <meta name="theme-color" content="#FAF5EA">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
@@ -65,6 +65,7 @@
 </script>
 <!-- adsense:auto-ads -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3254582406359037" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/css/ja-catalog.css">
 </head>
 <body data-page="gifts">
 
@@ -86,13 +87,44 @@
 </nav>
 
 <header class="page-hero">
-  <p class="crumbs"><a href="./">ホーム</a> / プレゼント攻略</p>
-  <span class="hero-kicker display" style="background:var(--coral);color:#fff">💝 全住民早見表 · 検証済みデータ</span>
-  <h1 class="display">住民<em>プレゼント攻略</em></h1>
-  <p class="page-sub">好感度のすべて — <b>好きな贈り物早見表、毎日の仕組み、誕生日カレンダー、ハート5イベント</b>。正しい贈り物は3日分の効果、間違いは逆に好感度ダウン。</p>
+  <p class="crumbs"><a href="./">ホーム</a> / プレゼント</p>
+  <span class="hero-kicker display">💝 住民別プレゼントガイド</span>
+  <h1 class="display">住民の<em>好きなものと誕生日</em></h1>
+  <p class="page-sub">住民名やアイテム名で検索できます。贈る前に「苦手なもの」もチェックしましょう。</p>
+  <div class="catalog-jumps"><a href="#gift-table-sec">住民一覧</a><a href="#birthdays">誕生日カレンダー</a><a href="#easy-gifts">手軽な贈り物</a></div>
 </header>
 
 <main class="wrap">
+  <section data-catalog id="gift-table-sec">
+    <div class="sec-head">
+      <h2 class="display"><span class="wavy">住民別プレゼント早見表</span></h2>
+    </div>
+    <p class="sec-desc">住民名は中国語表記です。「未公開」は参照先の攻略サイトに情報がない項目です。</p>
+    <div class="catalog-tools" hidden>
+      <label for="catalog-search">住民名・季節・アイテム名</label>
+      <input id="catalog-search" type="search" placeholder="例：リンゴ" autocomplete="off">
+      <button type="button">クリア</button>
+      <span role="status"></span>
+    </div>
+    <div class="tbl-scroll">
+      <table class="gift-table">
+        <thead>
+          <tr><th scope="col">住民</th><th scope="col">役割</th><th scope="col">誕生日</th><th scope="col">大好きな贈り物</th><th scope="col">好き</th><th scope="col">苦手なもの</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="npc">💗 初夏（Chuxia）</td><td>コミュニティセンター助手 · 幼なじみ</td><td>秋 26 日</td><td class="love">イチゴムース、ティラミス</td><td>飲み物、巨大作物、黄金の果実、花、焼き菓子、お菓子</td><td class="avoid">魚介、昆虫（大嫌い：魚料理・エビ料理）</td></tr>
+          <tr><td class="npc">🛠️ 百里零（Baili Ling）</td><td>製作の師匠 · 雑貨店主</td><td>春 21 日</td><td class="love">鉱石、手芸品</td><td>本、花</td><td class="avoid">肥料、動物のえさ、釣り餌（大嫌い：昆虫）</td></tr>
+          <tr><td class="npc">🐮 丁小葵（Ding Xiaokui）</td><td>牧場の師匠 · 緑茵牧場主</td><td>夏 4 日</td><td class="love">動物のえさ、服、小説</td><td>月映えの森の採集植物、花、ペットフード</td><td class="avoid">肥料、お菓子、酒（大嫌い：肉料理、肉）</td></tr>
+          <tr><td class="npc">🌾 顧禾（Gu He）</td><td>農業の師匠 · 隣のお兄さん</td><td>冬 1 日</td><td class="love">種、自家製農作物</td><td>本、鉢植え、肥料</td><td class="avoid">動物のえさ、飲み物、お菓子（大嫌い：酒）</td></tr>
+          <tr><td class="npc">🧭 嵐（Lan）</td><td>冒険の師匠 · 探検家ギルド長</td><td>夏 10 日</td><td class="love">月映えの森の採集植物、リンゴ</td><td>服</td><td class="avoid">作物の種、えさ、お菓子（大嫌い：海産物、漬物）</td></tr>
+          <tr><td class="npc">🌊 楓汐（Fengxi）</td><td>釣りの師匠 · 深海観測所</td><td>秋 11 日</td><td>未公開</td><td>服、月映えの森の採集植物</td><td class="avoid">作物の種、えさ、お菓子</td></tr>
+          <tr><td class="npc">🌸 艾米（Aimi）</td><td>花屋の店主</td><td>調査中</td><td>未公開</td><td>ニシキゴイ、月のサカガイ、わたあめ、にんじん丼</td><td class="avoid">調査中</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="warn-box" style="margin-top:18px;background:rgba(236,140,150,.1);border-color:rgba(236,140,150,.45)">💡 <b>艾米の花屋は町の中心</b> — 艾米の好感度は「ニシキゴイ / 月のサカガイ」ルート。ニシキゴイは深夜の秘密の池で狙えます（<a href="fishing" style="color:inherit;font-weight:700">釣り図鑑</a>参照）。1匹で図鑑と好感度の両取り。</div>
+  </section>
+
 
   <section class="reveal" style="padding-top:40px">
     <div class="sec-head">
@@ -132,31 +164,6 @@
     </div>
   </section>
 
-  <section class="reveal" id="gift-table-sec">
-    <div class="sec-head">
-      <span class="sec-tag display coral">💝 早見表</span>
-      <h2 class="display"><span class="wavy">住民プレゼント早見表</span></h2>
-    </div>
-    <p class="sec-desc">主要住民の好み一覧（ゲーム内照合用に中国語表記を併記）。公式攻略Wiki（BWIKI）とコミュニティ攻略の照合データ。「未公開」は攻略サイト未収録の意味。</p>
-    <div class="tbl-scroll">
-      <table class="gift-table">
-        <thead>
-          <tr><th>住民</th><th>役割</th><th>誕生日</th><th>大好きな贈り物</th><th>好き</th><th>避けたい（嫌い / 大嫌い）</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="npc">💗 初夏（Chuxia）</td><td>コミュニティセンター助手 · 幼なじみ</td><td>秋 26 日</td><td class="love">イチゴムース、ティラミス</td><td>飲み物、巨大作物、黄金の果実、花、焼き菓子、お菓子</td><td class="avoid">魚介、昆虫（大嫌い：魚料理・エビ料理）</td></tr>
-          <tr><td class="npc">🛠️ 百里零（Baili Ling）</td><td>製作の師匠 · 雑貨店主</td><td>春 21 日</td><td class="love">鉱石、手芸品</td><td>本、花</td><td class="avoid">肥料、動物のえさ、釣り餌（大嫌い：昆虫）</td></tr>
-          <tr><td class="npc">🐮 丁小葵（Ding Xiaokui）</td><td>牧場の師匠 · 緑茵牧場主</td><td>夏 4 日</td><td class="love">動物のえさ、服、小説</td><td>月映えの森の採集植物、花、ペットフード</td><td class="avoid">肥料、お菓子、酒（大嫌い：肉料理、肉）</td></tr>
-          <tr><td class="npc">🌾 顧禾（Gu He）</td><td>農業の師匠 · 隣のお兄さん</td><td>冬 1 日</td><td class="love">種、自家製農作物</td><td>本、鉢植え、肥料</td><td class="avoid">動物のえさ、飲み物、お菓子（大嫌い：酒）</td></tr>
-          <tr><td class="npc">🧭 嵐（Lan）</td><td>冒険の師匠 · 探検家ギルド長</td><td>夏 10 日</td><td class="love">月映えの森の採集植物、リンゴ</td><td>服</td><td class="avoid">作物の種、えさ、お菓子（大嫌い：海産物、漬物）</td></tr>
-          <tr><td class="npc">🌊 楓汐（Fengxi）</td><td>釣りの師匠 · 深海観測所</td><td>秋 11 日</td><td>未公開</td><td>服、月映えの森の採集植物</td><td class="avoid">作物の種、えさ、お菓子</td></tr>
-          <tr><td class="npc">🌸 艾米（Aimi）</td><td>花屋の店主</td><td>調査中</td><td>未公開</td><td>ニシキゴイ、月のサカガイ、わたあめ、にんじん丼</td><td class="avoid">調査中</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="warn-box" style="margin-top:18px;background:rgba(236,140,150,.1);border-color:rgba(236,140,150,.45)">💡 <b>艾米の花屋は町の中心</b> — 艾米の好感度は「ニシキゴイ / 月のサカガイ」ルート。ニシキゴイは深夜の秘密の池で狙えます（<a href="fishing" style="color:inherit;font-weight:700">釣り図鑑</a>参照）。1匹で図鑑と好感度の両取り。</div>
-  </section>
-
   <section class="reveal">
     <div class="sec-head">
       <span class="sec-tag display blue">📊 数値参考</span>
@@ -180,7 +187,7 @@
     <div class="warn-box" style="margin-top:18px">⚠️ <b>食材のばらまき注意</b> — 初夏は魚・エビ料理が大嫌い、丁小葵は肉料理が大嫌い、嵐は海産物が大嫌い。漁獲をそのまま渡す前に早見表で確認を。好感度マイナスで元も子もありません。</div>
   </section>
 
-  <section class="reveal">
+  <section class="reveal" id="easy-gifts">
     <div class="sec-head">
       <span class="sec-tag display green">💰 タダ路線</span>
       <h2 class="display"><span class="wavy">お金のかからない「大好き」リスト</span></h2>
@@ -242,7 +249,7 @@
     <div class="warn-box" style="margin-top:18px">📌 <b>誕生日は好感度のレバレッジ</b> — 誕生日に「大好き」を贈ると、普段よりはるかに多くの好感度が入ります。対象の大好き品は 1 シーズン前から準備を：初夏（秋 26 日）のイチゴムースは料理レベルが必要なので、夏のうちに練習しておきましょう。配分は下の誕生日カレンダーと <a href="weather">天気カレンダー</a> を組み合わせて計画を。</div>
   </section>
 
-  <section class="reveal">
+  <section class="reveal" id="birthdays">
     <div class="sec-head">
       <span class="sec-tag display gold" style="background:var(--gold);color:#fff">🎂 誕生日カレンダー</span>
       <h2 class="display"><span class="wavy">住民の誕生日：季節別リスト</span></h2>
@@ -357,5 +364,6 @@
 <script src="../assets/js/lang.js"></script>
 <script src="../assets/js/analytics-config.js"></script>
 <script src="../assets/js/analytics.js"></script>
+<script src="../assets/js/ja-catalog.js"></script>
 </body>
 </html>
