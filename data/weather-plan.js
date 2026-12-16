@@ -4,7 +4,7 @@ window.HEARTOPIA_WEATHER_PLAN = {
   "sourceScope": "TapTap community calendar; other game regions not independently verified",
   "sourceUrl": "https://www.taptap.cn/user/594768777",
   "updated": "2026-12-15",
-  "generatedAt": "2026-12-16 13:13:33",
+  "generatedAt": "2026-12-16 14:27:54",
   "days": {
     "2026-09-01": {
       "phases": [
