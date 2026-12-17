@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "weekday": "星期四",
-  "generatedAt": "2026-12-17 06:43:27",
+  "generatedAt": "2026-12-17 10:18:42",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -95,7 +95,7 @@
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 17
+        "posts": 15
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
