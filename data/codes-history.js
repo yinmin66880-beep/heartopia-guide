@@ -1,6 +1,13 @@
 /* 心动小镇每日码历史归档 · 由 scripts/fetch_daily.py 自动生成，勿手改 */
 window.HEARTOPIA_CODE_HISTORY = [
   {
+    "date": "2026-12-18",
+    "codes": [
+      "6P8KKFG"
+    ],
+    "api": true
+  },
+  {
     "date": "2026-12-17",
     "codes": [
       "QDWF4WU"
