@@ -2,7 +2,7 @@
  * scripts/fetch_daily.py가 자동 생성합니다 — 수동 수정하지 마세요.
  * 게임 내 날씨는 공식 고정 일정을 따르며, 커뮤니티 게시물과 매일 대조합니다. */
 window.HEARTOPIA_WEATHER = {
-  updated: "2026-12-15",
+  updated: "2026-12-18",
   source: {
     name: "TapTap 하트오피아 · 커뮤니티 날씨 정보",
     url: "https://www.taptap.cn/user/594768777"
@@ -61,6 +61,12 @@ window.HEARTOPIA_WEATHER = {
     "label": "눈",
     "icon": "❄️",
     "note": "06:00-24:00 눈",
+    "fish": "대게 · 얼음바다 천사"
+  },
+  "2026-12-18": {
+    "label": "눈",
+    "icon": "❄️",
+    "note": "06:00-12:00 눈",
     "fish": "대게 · 얼음바다 천사"
   }
 }
