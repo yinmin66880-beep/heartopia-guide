@@ -3,8 +3,8 @@ window.HEARTOPIA_WEATHER_PLAN = {
   "sourceOffsetMinutes": 480,
   "sourceScope": "TapTap community calendar; other game regions not independently verified",
   "sourceUrl": "https://www.taptap.cn/user/594768777",
-  "updated": "2026-12-18",
-  "generatedAt": "2026-12-22 06:41:51",
+  "updated": "2026-12-22",
+  "generatedAt": "2026-12-22 11:18:02",
   "days": {
     "2026-09-01": {
       "phases": [
@@ -537,6 +537,21 @@ window.HEARTOPIA_WEATHER_PLAN = {
           "t": "snow",
           "s": 6,
           "e": 12
+        }
+      ],
+      "auto": true
+    },
+    "2026-12-22": {
+      "phases": [
+        {
+          "t": "rain",
+          "s": 6,
+          "e": 18
+        },
+        {
+          "t": "meteor",
+          "s": 18,
+          "e": 24
         }
       ],
       "auto": true
