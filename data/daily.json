@@ -1,11 +1,21 @@
 {
   "date": "2026-12-24",
   "weekday": "星期四",
-  "generatedAt": "2026-12-24 10:30:31",
+  "generatedAt": "2026-12-24 18:53:14",
   "status": "live",
-  "weather": null,
+  "weather": {
+    "icon": "🌧️",
+    "label": "雨",
+    "detail": "12:00-18:00 雨",
+    "fishTip": "🌧️ 雨天限定鱼可钓：沙白鱼、欧洲鳗鲡（夜晚）。"
+  },
   "specialForecast": null,
-  "codes": [],
+  "codes": [
+    {
+      "code": "MSK26HK",
+      "note": "置顶码评 · 当日 23:59:59 前有效"
+    }
+  ],
   "redeemPath": "游戏内【手表】→【设置】→【兑换码】",
   "codeRule": "每日兑换码约 18:00 更新，有效至当日 23:59:59",
   "resources": [
@@ -24,7 +34,7 @@
   "resourceUnlock": "需完成【寻找星灵】主线任务后才能采集",
   "sources": [
     {
-      "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
+      "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
       "url": "https://www.taptap.cn/moment/651125368966612788"
     },
     {
@@ -50,6 +60,10 @@
     {
       "name": "TapTap 策略库 · 天气预报汇总",
       "url": "https://www.taptap.cn/app/45213/strategy/entity-collection/283527"
+    },
+    {
+      "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
+      "url": "https://www.taptap.cn/user/741611957"
     }
   ],
   "audit": {
@@ -69,8 +83,8 @@
     "sourcesOk": [
       {
         "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
-        "isTargetDate": false,
-        "posts": 2
+        "isTargetDate": true,
+        "posts": 3
       },
       {
         "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
@@ -95,7 +109,7 @@
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": true,
-        "posts": 14
+        "posts": 11
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -109,16 +123,17 @@
       },
       {
         "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
-        "isTargetDate": false,
-        "posts": 6
+        "isTargetDate": true,
+        "posts": 7
       }
     ],
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
+      "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源） 提取到当日兑换码 MSK26HK（努力再努力 18:04 发布）",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 8 号家园门口",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 温泉山遗迹",
-      "天气日历未覆盖 2026-12-24，等待自动学习或人工补录"
+      "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API） 学习到 2026-12-24 天气: 雨"
     ]
   }
 }

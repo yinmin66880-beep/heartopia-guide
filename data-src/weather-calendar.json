@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "source": {
     "name": "TapTap 心动小镇 · 社区每日攻略（筱鑫）+ 天气预报策略库",
     "url": "https://www.taptap.cn/user/594768777",
@@ -553,6 +553,16 @@
           "t": "meteor",
           "s": 18,
           "e": 24
+        }
+      ],
+      "auto": true
+    },
+    "2026-12-24": {
+      "phases": [
+        {
+          "t": "rain",
+          "s": 12,
+          "e": 18
         }
       ],
       "auto": true
