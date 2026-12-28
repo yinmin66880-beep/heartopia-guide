@@ -73,6 +73,14 @@
       "type": "author-moments-api",
       "priority": "primary",
       "enabled": true
+    },
+    {
+      "name": "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）",
+      "url": "https://www.taptap.cn/user/424083643",
+      "authorId": 424083643,
+      "type": "author-moments-api",
+      "priority": "primary",
+      "enabled": true
     }
   ],
   "gameRules": {
