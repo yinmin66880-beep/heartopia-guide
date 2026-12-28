@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2026-12-28",
   "weekday": "星期一",
-  "generatedAt": "2026-12-28 10:05:29",
+  "generatedAt": "2026-12-28 10:46:40",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -61,7 +61,8 @@ window.HEARTOPIA_DAILY = {
       "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
       "TapTap 策略库 · 每日兑换码汇总",
       "TapTap 策略库 · 天气预报汇总",
-      "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）"
+      "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
+      "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）"
     ],
     "sourcesOk": [
       {
@@ -87,12 +88,12 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 1
+        "posts": 0
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": false,
-        "posts": 16
+        "posts": 13
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -108,6 +109,11 @@ window.HEARTOPIA_DAILY = {
         "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
         "isTargetDate": true,
         "posts": 6
+      },
+      {
+        "name": "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）",
+        "isTargetDate": false,
+        "posts": 1
       }
     ],
     "sourcesFailed": [],
@@ -115,6 +121,7 @@ window.HEARTOPIA_DAILY = {
     "notes": [
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 10 号家园门口",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 2 号家园门口",
+      "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API） 学习到 2026-12-27 天气: 彩虹",
       "天气日历未覆盖 2026-12-28，等待自动学习或人工补录"
     ]
   }
