@@ -1,24 +1,19 @@
 /* 心动小镇每日情报 · 由 scripts/fetch_daily.py 自动生成，勿手改 */
 window.HEARTOPIA_DAILY = {
-  "date": "2026-12-28",
-  "weekday": "星期一",
-  "generatedAt": "2026-12-28 20:21:09",
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "generatedAt": "2026-12-29 07:18:50",
   "status": "live",
   "weather": null,
   "specialForecast": null,
-  "codes": [
-    {
-      "code": "AMNR67X",
-      "note": "置顶码评 · 当日 23:59:59 前有效"
-    }
-  ],
+  "codes": [],
   "redeemPath": "游戏内【手表】→【设置】→【兑换码】",
   "codeRule": "每日兑换码约 18:00 更新，有效至当日 23:59:59",
   "resources": [
     {
       "emo": "🪵",
       "name": "溜溜橡木",
-      "pos": "10 号家园门口"
+      "pos": "7 号家园门口"
     },
     {
       "emo": "💎",
@@ -30,7 +25,7 @@ window.HEARTOPIA_DAILY = {
   "resourceUnlock": "需完成【寻找星灵】主线任务后才能采集",
   "sources": [
     {
-      "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
+      "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
       "url": "https://www.taptap.cn/moment/651125368966612788"
     },
     {
@@ -38,16 +33,8 @@ window.HEARTOPIA_DAILY = {
       "url": "https://www.taptap.cn/moment/844636406570549558"
     },
     {
-      "name": "TapTap 社区攻略 · 当日情报",
-      "url": "https://www.taptap.cn/moment/844484238282589354"
-    },
-    {
       "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
       "url": "https://www.taptap.cn/app/45213/topic"
-    },
-    {
-      "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
-      "url": "https://www.taptap.cn/hashtag/心动小镇鑫时代"
     },
     {
       "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -56,15 +43,11 @@ window.HEARTOPIA_DAILY = {
     {
       "name": "TapTap 策略库 · 天气预报汇总",
       "url": "https://www.taptap.cn/app/45213/strategy/entity-collection/283527"
-    },
-    {
-      "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
-      "url": "https://www.taptap.cn/user/741611957"
     }
   ],
   "audit": {
     "fetchMode": "online",
-    "targetDate": "2026-12-28",
+    "targetDate": "2026-12-29",
     "sourcesTried": [
       "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
@@ -80,7 +63,7 @@ window.HEARTOPIA_DAILY = {
     "sourcesOk": [
       {
         "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
-        "isTargetDate": true,
+        "isTargetDate": false,
         "posts": 2
       },
       {
@@ -95,18 +78,18 @@ window.HEARTOPIA_DAILY = {
       },
       {
         "name": "TapTap 社区攻略 · 当日情报",
-        "isTargetDate": true,
+        "isTargetDate": false,
         "posts": 1
       },
       {
         "name": "话题广场 · 心动小镇每日攻略（筱鑫全文字帖）",
         "isTargetDate": true,
-        "posts": 0
+        "posts": 1
       },
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
-        "isTargetDate": true,
-        "posts": 12
+        "isTargetDate": false,
+        "posts": 15
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
@@ -120,8 +103,8 @@ window.HEARTOPIA_DAILY = {
       },
       {
         "name": "TapTap 饼饼脆脆鲨 · 每日攻略原帖（作者 API）",
-        "isTargetDate": true,
-        "posts": 6
+        "isTargetDate": false,
+        "posts": 5
       },
       {
         "name": "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）",
@@ -132,10 +115,9 @@ window.HEARTOPIA_DAILY = {
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
-      "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源） 提取到当日兑换码 AMNR67X（努力再努力 18:00 发布）",
-      "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 10 号家园门口",
+      "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 7 号家园门口",
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 2 号家园门口",
-      "天气日历未覆盖 2026-12-28，等待自动学习或人工补录"
+      "天气日历未覆盖 2026-12-29，等待自动学习或人工补录"
     ]
   }
 };
