@@ -52,10 +52,16 @@ window.HEARTOPIA_WEATHER = {
     "fish": "Hammerhead Shark · Rainbow Trout"
   },
   "2026-12-31": {
-    "label": "Rain",
-    "icon": "🌧️",
-    "note": "06:00-12:00 Rain",
-    "fish": "Sand Bream · European Eel"
+    "label": "Rain → Meteor Shower",
+    "icon": "🌧️🌠",
+    "note": "06:00-12:00 Rain, 18:00-24:00 Meteor Shower",
+    "fish": "Exclusive meteorite gathering"
+  },
+  "2027-01-01": {
+    "label": "Meteor Shower → Rain",
+    "icon": "🌠🌧️",
+    "note": "00:00-06:00 Meteor Shower, 06:00-12:00 Rain",
+    "fish": "Exclusive meteorite gathering"
   }
 }
 };
