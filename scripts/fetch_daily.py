@@ -368,23 +368,49 @@ WEATHER_HOUR_RANGE = rf"(?<![\d:]){WEATHER_CLOCK}\s*[-–~]\s*{WEATHER_CLOCK}(?!
 
 def relative_weather_segments(seg):
     """Keep relative-day weather within its sentence or numbered list item."""
+    # Normalize only complete Chinese clock hours, never dates or partial hours.
+    digits = "零一二三四五六七八九"
+    hours = {word: str(hour) for hour, word in enumerate(digits)}
+    hours.update({"〇": "0", "两": "2", "十": "10", "二十": "20"})
+    hours.update({"十" + digits[hour]: str(10 + hour) for hour in range(1, 10)})
+    hours.update({"二十" + digits[hour]: str(20 + hour) for hour in range(1, 5)})
+    seg = re.sub(r"(?<![零〇一二两三四五六七八九十])([零〇一二两三四五六七八九十]{1,3})(?=点)",
+                 lambda m: hours.get(m[1], m[1]), seg)
     # "Tonight 0:00 to the second day 12:00" is wholly on the next date.
     # Normalize only an explicit midnight start; other cross-day ranges stay
     # unresolved rather than assigning them to today or inventing hours.
     seg = re.sub(r"今晚\s*0{1,2}(?::00)?\s*点?\s*[-–~]\s*第二天\s*",
                  "明天0点-", seg)
-    offsets = {"今天": 0, "今日": 0, "明天": 1, "明日": 1,
+    offsets = {"今天": 0, "今日": 0, "明天": 1, "明日": 1, "第二天": 1,
                "后天": 2, "后日": 2, "大后天": 3,
                "昨天": -1, "昨日": -1, "前天": -2, "前日": -2}
-    marker = r"大后天|后天|后日|明天|明日|前天|前日|昨天|昨日|今天|今日"
+    marker = r"大后天|后天|后日|明天|明日|第二天|前天|前日|昨天|昨日|今天|今日"
     if not re.search(marker, seg):
         return [(0, seg)]
     # A semicolon between adjacent clock ranges shares the following weather
     # and relative day. Keep sentence/list boundaries elsewhere unchanged.
     seg = re.sub(rf"{WEATHER_HOUR_RANGE}(?:\s*[；;]\s*{WEATHER_HOUR_RANGE})+",
                  lambda m: re.sub(r"[；;]", "，", m.group()), seg)
+
+    def shared_midnight(match):
+        end = weather_clock_hour(match[2], is_end=True)
+        if end is None or not 0 < end <= 24:
+            return match.group()
+        return f"{match[1]}{match[3]}；明天0点-{match[2]}{match[3]}"
+
     result = []
     for clause in re.split(r"[。；;\n]|(?<!\d)\d{1,2}[、]", seg):
+        # Two adjacent windows can explicitly share weather across midnight.
+        # Only a current-day clause beginning with a range ending at 24 qualifies;
+        # a future-day marker or intervening prose must not lend it weather.
+        clause = re.sub(
+            rf"^(\s*(?:(?:今天|今日|今晚)\s*)?{WEATHER_CLOCK}\s*[-–~]\s*24(?::00)?\s*点?)"
+            rf"\s*[,，、]\s*24(?::00)?\s*点?\s*[-–~]\s*第二天\s*({WEATHER_CLOCK})(?![\d:])"
+            r"\s*(都是(?:流星雨|彩虹天|雨天|雪天))",
+            shared_midnight, clause)
+        # 24:00 is 00:00 on the explicitly named following day.
+        clause = re.sub(r"^\s*(?:(?:今晚|今天|今日)\s*)?24(?::00)?\s*点?\s*[-–~]\s*第二天\s*",
+                        "明天0点-", clause)
         matches = list(re.finditer(marker, clause))
         if not matches:
             result.append((0, clause))
@@ -473,7 +499,7 @@ def parse_weather_segment(seg):
     timed = []
     for match in re.finditer(
         rf"({hour_range}(?:\s*[,，、；;]\s*{hour_range})*)\s*"
-        r"((?:[有是]\s*)?(?:流星雨|流星|彩虹天|彩虹|下雨天|下雨|雨天|下雪天|下雪|雪天|酷暑天)"
+        r"((?:(?:都是|[有是])\s*)?(?:流星雨|流星|彩虹天|彩虹|下雨天|下雨|雨天|下雪天|下雪|雪天|酷暑天)"
         r"|有\s*(?:[雨雪]|🌈)(?=$|[\s，,。；;!！?？#\\]))", seg):
         key = "rainbow" if "🌈" in match.group(2) else wx_types_in(match.group(2))[0]
         for span in re.finditer(hour_range, match.group(1)):
@@ -807,9 +833,12 @@ def parse_forecasts(seg, seg_date):
         if offset > 0:
             phases = parse_weather_segment(text)
             if phases:
-                entry = (seg_date + timedelta(days=offset), phases)
-                if entry not in out:
-                    out.append(entry)
+                forecast_date = seg_date + timedelta(days=offset)
+                existing = next((p for day, p in out if day == forecast_date), None)
+                if existing is None:
+                    out.append((forecast_date, phases))
+                else:
+                    existing.extend(p for p in phases if p not in existing)
     for m in re.finditer(
             r"((?:\d{1,2}日\s*周[一二三四五六日天]\s*)+)"
             r"(?:(\d{1,2})\s*[-–~]\s*(\d{1,2})\s*点?\s*)?(\S{1,12})", seg):

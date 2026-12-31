@@ -233,6 +233,58 @@ class MomentContentTests(unittest.TestCase):
 
 
 class ForecastTests(unittest.TestCase):
+    def test_new_year_shared_meteor_windows_and_chinese_next_day_rain(self):
+        text = ("12.31号心动小镇攻略来啦！！！ 1、冬愿嘉年华第二阶段开启啦 "
+                "2、今天6-12点是雨天，可以去文艺街找朵朵买糖哦 "
+                "3、18-24点，24-第二天6点都是流星雨，会在🍎更新陨石位置 "
+                "4、第二天六点-12点有雨，同样可以去文艺街找朵朵买糖哦 "
+                "5、18点更新兑换码")
+        today = [{"t": "rain", "s": 6, "e": 12},
+                 {"t": "meteor", "s": 18, "e": 24}]
+        tomorrow = [{"t": "meteor", "s": 0, "e": 6},
+                    {"t": "rain", "s": 6, "e": 12}]
+        self.assertEqual(pipeline.parse_today_weather(text), today)
+        self.assertEqual(pipeline.parse_forecasts(text, date(2026, 12, 31)),
+                         [(date(2027, 1, 1), tomorrow)])
+        calendar = {"days": {}}
+        pipeline.learn_weather(calendar, [(date(2026, 12, 31), text)],
+                               {"name": "original"}, date(2026, 12, 31), {"notes": []})
+        self.assertEqual(calendar["days"], {
+            "2026-12-31": {"phases": today, "auto": True},
+            "2027-01-01": {"phases": tomorrow, "auto": True}})
+        manual = {"phases": [{"t": "snow", "s": 12, "e": 18}]}
+        calendar["days"]["2027-01-01"] = manual
+        pipeline.learn_weather(calendar, [(date(2026, 12, 31), text)],
+                               {"name": "original"}, date(2026, 12, 31), {"notes": []})
+        self.assertEqual(calendar["days"]["2027-01-01"], manual)
+
+    def test_explicit_second_day_clocks_preserve_unknown_hours(self):
+        for text in ("第二天六点-十二点有雨", "第二天早上六点-中午十二点有雨",
+                     "明天六点-12点有雨"):
+            with self.subTest(text=text):
+                self.assertIsNone(pipeline.parse_today_weather(text))
+                self.assertEqual(pipeline.parse_forecasts(text, date(2026, 12, 31)),
+                                 [(date(2027, 1, 1), [{"t": "rain", "s": 6, "e": 12}])])
+        self.assertEqual(pipeline.parse_today_weather("6-12点，18-24点都是雨天"),
+                         [{"t": "rain", "s": 6, "e": 12},
+                          {"t": "rain", "s": 18, "e": 24}])
+
+    def test_shared_midnight_weather_does_not_borrow_other_clauses_or_future_dates(self):
+        for text in ("18-24点，24-第二天6点更新兑换码，流星雨攻略",
+                     "18-24点；24-第二天6点都是流星雨",
+                     "18-24点，24-第二天6:30都是流星雨",
+                     "18-24点，24-第二天25点都是流星雨",
+                     "明天18-24点，24-第二天6点都是流星雨"):
+            with self.subTest(text=text):
+                self.assertIsNone(pipeline.parse_today_weather(text))
+                if "；" not in text:
+                    self.assertEqual(pipeline.parse_forecasts(text, date(2026, 12, 31)), [])
+        for text in ("24-第二天6点都是流星雨", "24:00-第二天六点都是流星雨"):
+            with self.subTest(text=text):
+                self.assertIsNone(pipeline.parse_today_weather(text))
+                self.assertEqual(pipeline.parse_forecasts(text, date(2026, 12, 31)),
+                                 [(date(2027, 1, 1), [{"t": "meteor", "s": 0, "e": 6}])])
+
     def test_tonight_midnight_to_second_day_is_a_next_day_forecast(self):
         text = ("11.26号心动小镇攻略来啦！！！ 1、萤石在7号家园 "
                 "2、溜溜木在6号家园 3、今晚18-24点有流星雨哦，"
