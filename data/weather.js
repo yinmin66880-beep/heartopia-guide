@@ -2,7 +2,7 @@
  * 由 scripts/fetch_daily.py 从 data-src/weather-calendar.json 自动生成，勿手改。
  * 游戏内天气为官方固定排期，本日历由社区攻略帖每日对照维护。 */
 window.HEARTOPIA_WEATHER = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   source: {
     name: "TapTap 心动小镇 · 社区天气攻略汇总",
     url: "https://www.taptap.cn/user/594768777"
@@ -58,10 +58,10 @@ window.HEARTOPIA_WEATHER = {
     "fish": "流星雨限定采集（星陨矿石）"
   },
   "2027-01-01": {
-    "label": "流星雨转雨",
-    "icon": "🌠🌧️",
-    "note": "00:00-06:00 流星雨，06:00-12:00 雨",
-    "fish": "流星雨限定采集（星陨矿石）"
+    "label": "彩虹",
+    "icon": "🌈",
+    "note": "12:00-18:00 彩虹",
+    "fish": "锤头鲨 · 彩虹鳟"
   }
 }
 };

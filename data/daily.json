@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
   "weekday": "星期五",
-  "generatedAt": "2027-01-01 10:41:43",
+  "generatedAt": "2027-01-01 19:46:45",
   "status": "live",
   "weather": {
-    "icon": "🌠🌧️",
-    "label": "流星雨转雨",
-    "detail": "00:00-06:00 流星雨，06:00-12:00 雨",
-    "fishTip": "🌠 今晚流星雨 —— 星陨矿石全图刷新，记得找朵朵兑换限定家具。"
+    "icon": "🌈",
+    "label": "彩虹",
+    "detail": "12:00-18:00 彩虹",
+    "fishTip": "🌈 彩虹天限定鱼别错过：锤头鲨（白天）、彩虹鳟（清晨/午后）。"
   },
   "specialForecast": null,
   "codes": [],
@@ -43,6 +43,10 @@
     {
       "name": "TapTap 策略库 · 天气预报汇总",
       "url": "https://www.taptap.cn/app/45213/strategy/entity-collection/283527"
+    },
+    {
+      "name": "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）",
+      "url": "https://www.taptap.cn/user/424083643"
     }
   ],
   "audit": {
@@ -108,15 +112,16 @@
       },
       {
         "name": "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API）",
-        "isTargetDate": false,
-        "posts": 0
+        "isTargetDate": true,
+        "posts": 1
       }
     ],
     "sourcesFailed": [],
     "conflicts": [],
     "notes": [
       "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 溜溜橡木: 6 号家园门口",
-      "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 11 号家园门口"
+      "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气） 新建物资条目 无瑕萤石: 11 号家园门口",
+      "TapTap 努力再努力 · 每日攻略及天气原帖（作者 API） 修正 2027-01-01 天气 → 彩虹"
     ]
   }
 }

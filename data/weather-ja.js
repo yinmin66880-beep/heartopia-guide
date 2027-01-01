@@ -2,7 +2,7 @@
  * scripts/fetch_daily.py による自動生成 — 手書き編集はしないでください。
  * ゲーム内天気は公式の固定スケジュールに従います。コミュニティ投稿と毎日照合しています。 */
 window.HEARTOPIA_WEATHER = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   source: {
     name: "TapTap ハートピア · コミュニティ天気情報",
     url: "https://www.taptap.cn/user/594768777"
@@ -58,10 +58,10 @@ window.HEARTOPIA_WEATHER = {
     "fish": "隕石の限定採集"
   },
   "2027-01-01": {
-    "label": "流星群のち雨",
-    "icon": "🌠🌧️",
-    "note": "00:00-06:00 流星群、06:00-12:00 雨",
-    "fish": "隕石の限定採集"
+    "label": "虹",
+    "icon": "🌈",
+    "note": "12:00-18:00 虹",
+    "fish": "シュモクザメ · ニジマス"
   }
 }
 };
