@@ -16,6 +16,63 @@ spec.loader.exec_module(pipeline)
 
 
 class CodeHistoryTests(unittest.TestCase):
+    def test_author_replies_supply_long_codes_with_their_own_dates(self):
+        def comment(text, day, identity=424083643):
+            return {"created_time": int(datetime(2026, 12, day, 20, tzinfo=pipeline.BJT).timestamp()),
+                    "author": {"id": identity, "name": "author"},
+                    "contents": {"json": [{"children": [{"text": text}]}]}}
+        parent = comment("20点更新", 30)
+        parent["child_posts"] = [comment("RING27QX7M", 31), comment("LUCKY27RP9T", 31),
+                                 comment("82HUT3C", 31, 999), comment("BAD27CODE9", 31, 999)]
+        with patch.object(pipeline.urllib.request, "urlopen", return_value=io.BytesIO(
+                json.dumps({"data": {"list": [parent]}}).encode())):
+            pairs, _, no_code = pipeline.fetch_comment_codes("1", date(2027, 1, 2))
+        self.assertEqual([(d, code) for d, code, *_ in pairs],
+                         [(date(2026, 12, 31), "RING27QX7M"), (date(2026, 12, 31), "LUCKY27RP9T")])
+        self.assertEqual(no_code, set())
+
+    def test_author_eight_letter_code_keeps_case_and_publication_date(self):
+        published = datetime(2027, 1, 1, 18, 0, 42, tzinfo=pipeline.BJT)
+        comment = {"created_time": int(published.timestamp()), "is_top_comment": True,
+                   "author": {"id": 424083643, "name": "author"},
+                   "contents": {"json": [{"children": [{"text": "vogjyfgv"}]}]}}
+        response = json.dumps({"data": {"list": [comment]}}).encode()
+        with patch.object(pipeline.urllib.request, "urlopen", return_value=io.BytesIO(response)):
+            pairs, seen, no_code = pipeline.fetch_comment_codes("1", date(2027, 1, 2))
+        self.assertEqual(pairs, [(date(2027, 1, 1), "vogjyfgv", True, "author", "18:00")])
+        self.assertEqual(seen, {date(2027, 1, 1)})
+        self.assertEqual(no_code, set())
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "history.js"
+            with patch.object(pipeline, "CODES_HIST_JS", path), patch.object(pipeline, "ROOT", Path(tmp)):
+                pipeline.update_codes_history(date(2027, 1, 2), {"codes": []},
+                    {"pairs": pairs, "seen": ["2027-01-01"], "no_code": []}, [])
+                self.assertEqual(pipeline.load_codes_history(),
+                                 [{"date": "2027-01-01", "codes": ["vogjyfgv"], "api": True}])
+
+    def test_eight_letter_format_requires_author_and_complete_comment(self):
+        published = datetime(2027, 1, 1, 18, tzinfo=pipeline.BJT)
+        for identity, text in ((999, "vogjyfgv"), (424083643, "discussion vogjyfgv"),
+                               (424083643, "vogjyfgvx"), (424083643, "vogjyfg"),
+                               (424083643, "12345678"), (424083643, "abcdefgh_")):
+            with self.subTest(identity=identity, text=text):
+                comment = {"created_time": int(published.timestamp()), "author": {"id": identity},
+                           "contents": {"json": [{"children": [{"text": text}]}]}}
+                response = json.dumps({"data": {"list": [comment]}}).encode()
+                with patch.object(pipeline.urllib.request, "urlopen", return_value=io.BytesIO(response)):
+                    pairs, _, no_code = pipeline.fetch_comment_codes("1", date(2027, 1, 2))
+                self.assertEqual(pairs, [])
+                self.assertEqual(no_code, set())
+
+    def test_legacy_seven_character_codes_still_parse(self):
+        comment = {"created_time": int(datetime(2026, 12, 30, 18, tzinfo=pipeline.BJT).timestamp()),
+                   "author": {"id": 424083643, "name": "author"},
+                   "contents": {"json": [{"children": [{"text": "82HUT3C"}]}]}}
+        with patch.object(pipeline.urllib.request, "urlopen", return_value=io.BytesIO(
+                json.dumps({"data": {"list": [comment]}}).encode())):
+            pairs, _, _ = pipeline.fetch_comment_codes("1", date(2027, 1, 2))
+        self.assertEqual(pairs[0][:2], (date(2026, 12, 30), "82HUT3C"))
+
     def test_pending_morning_and_visitor_comment_do_not_create_no_code_day(self):
         target = date(2026, 11, 3)
         history = [{"date": "2026-11-02", "codes": ["HEGZSP5"], "api": True}]

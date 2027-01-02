@@ -79,6 +79,12 @@ BJT = timezone(timedelta(hours=8))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 CODE_RE = re.compile(r"\b([A-Z0-9]{7})\b")
+# Additional formats verified in the author's New Year comments/replies.
+# Require a complete author comment for these formats and preserve its case.
+AUTHOR_CODE_RE = re.compile(
+    r"(?:[A-Za-z]{8}|(?=[A-Z0-9]*[A-Z])(?=[A-Z0-9]*[0-9])[A-Z0-9]{10,11})"
+)
+DAILY_CODE_AUTHOR_ID = 424083643
 CODE_BLACKLIST = {"JAVASCR", "CHARSET", "ENCODE", "DEFAULT", "DISPLAY", "CONTENT"}
 # 评论「今日无/今天无」声明：后不紧跟汉字，避免误匹配「今日无意/无聊」等水友文本
 NO_CODE_RE = re.compile(r"今[日天]无(?![\u4e00-\u9fff])")
@@ -264,7 +270,13 @@ def fetch_comment_codes(moment_id, target, tries=3):
         raise last_err
 
     out, seen, no_code = [], set(), set()
-    for c in (data.get("data") or {}).get("list") or []:
+    comments = list((data.get("data") or {}).get("list") or [])
+    # Authors sometimes publish codes in replies to an earlier announcement.
+    # Visitor replies cannot introduce codes; every reply keeps its own timestamp.
+    for parent in list(comments):
+        comments.extend(child for child in parent.get("child_posts", [])
+                        if (child.get("author") or {}).get("id") == DAILY_CODE_AUTHOR_ID)
+    for c in comments:
         ts = c.get("created_time")
         if not ts:
             continue
@@ -274,6 +286,9 @@ def fetch_comment_codes(moment_id, target, tries=3):
         valid = [code for code in CODE_RE.findall(text)
                  if code not in CODE_BLACKLIST
                  and re.search(r"[A-Z]", code) and re.search(r"\d", code)]
+        if ((c.get("author") or {}).get("id") == DAILY_CODE_AUTHOR_ID
+                and AUTHOR_CODE_RE.fullmatch(text.strip())):
+            valid.append(text.strip())
         if valid:
             for code in valid:
                 if (d, code) not in [(x[0], x[1]) for x in out]:
@@ -1361,7 +1376,7 @@ def update_codes_history(target, daily, comment_data, hist, dry_run=False):
 def validate(daily):
     issues = []
     for c in daily["codes"]:
-        if not CODE_RE.fullmatch(c["code"]):
+        if not (CODE_RE.fullmatch(c["code"]) or AUTHOR_CODE_RE.fullmatch(c["code"])):
             issues.append(f"兑换码格式异常: {c['code']}")
     if not daily["weather"]:
         issues.append("天气数据缺失（日历未覆盖该日期）")
