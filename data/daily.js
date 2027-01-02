@@ -2,7 +2,7 @@
 window.HEARTOPIA_DAILY = {
   "date": "2027-01-02",
   "weekday": "星期六",
-  "generatedAt": "2027-01-02 10:40:09",
+  "generatedAt": "2027-01-02 10:44:59",
   "status": "live",
   "weather": null,
   "specialForecast": null,
@@ -56,7 +56,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "TapTap 每日更新帖 · 置顶码评（评论 API，兑换码权威源）",
         "isTargetDate": false,
-        "posts": 1
+        "posts": 4
       },
       {
         "name": "TapTap 每日更新帖（溜溜木/萤石/兑换码/天气）",
@@ -81,7 +81,7 @@ window.HEARTOPIA_DAILY = {
       {
         "name": "话题标签 · 心动小镇鑫时代（每日攻略聚合）",
         "isTargetDate": false,
-        "posts": 13
+        "posts": 14
       },
       {
         "name": "TapTap 策略库 · 每日兑换码汇总",
